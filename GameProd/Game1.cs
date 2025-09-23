@@ -5,6 +5,7 @@ class OutputClass
     public OutputClass(string inputString)
     {
         Console.WriteLine("Constructor");
+        Console.WriteLine("LoveDG");
         myString = inputString;
     }
     public void printString()
