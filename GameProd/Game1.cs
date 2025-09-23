@@ -10,7 +10,7 @@ class OutputClass
     }
     public void printString()
     {
-        
+        Console.WriteLine("{0}", myString);
     }
     ~OutputClass()
     {
