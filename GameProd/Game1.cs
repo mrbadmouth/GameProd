@@ -19,6 +19,8 @@ class ExampleClass
 {
     public static void Main()
     {
-        
+        OutputClass outCl = new OutputClass("This is printed by the output class.");
+        outCl.printString();
+        Console.ReadLine();
     }
 }
