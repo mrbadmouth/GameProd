@@ -6,6 +6,7 @@ class OutputClass
     {
         Console.WriteLine("Constructor");
         Console.WriteLine("LoveDG");
+        Console.WriteLine("LoveCMU");
         myString = inputString;
     }
     public void printString()
